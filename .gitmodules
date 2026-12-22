@@ -1,0 +1,4 @@
+[submodule "decomp"]
+	path = decomp
+	url = https://github.com/consolesplayingconsoles/jet-set-radio-decomp.git
+	branch = main
